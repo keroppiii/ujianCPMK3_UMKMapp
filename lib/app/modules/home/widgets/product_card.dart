@@ -28,7 +28,7 @@ class ProductCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            // Gambar produk
+            
             ClipRRect(
               borderRadius:
                   const BorderRadius.vertical(top: Radius.circular(16)),
@@ -40,7 +40,7 @@ class ProductCard extends StatelessWidget {
               ),
             ),
 
-            // Nama dan harga
+            
             Padding(
               padding: const EdgeInsets.all(10),
               child: Column(
@@ -69,7 +69,7 @@ class ProductCard extends StatelessWidget {
               ),
             ),
 
-            // Deskripsi (kalau ada)
+
             if (product['description'] != null &&
                 product['description']!.isNotEmpty)
               Padding(
@@ -85,7 +85,7 @@ class ProductCard extends StatelessWidget {
 
             const Spacer(),
 
-            // Tombol lihat detail
+
             Padding(
               padding: const EdgeInsets.only(bottom: 12, top: 8),
               child: ElevatedButton.icon(

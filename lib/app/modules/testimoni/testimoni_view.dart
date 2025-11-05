@@ -59,7 +59,7 @@ class TestimoniView extends StatelessWidget {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // Avatar bulat dengan inisial
+                  
                   CircleAvatar(
                     radius: 28,
                     backgroundColor: Colors.teal.shade400,
@@ -74,12 +74,12 @@ class TestimoniView extends StatelessWidget {
                   ),
                   const SizedBox(width: 16),
 
-                  // Isi testimoni
+                  
                   Expanded(
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        // Nama pelanggan
+                        
                         Text(
                           item['name'],
                           style: const TextStyle(
@@ -90,7 +90,7 @@ class TestimoniView extends StatelessWidget {
                         ),
                         const SizedBox(height: 6),
 
-                        // Komentar pelanggan
+                      
                         Text(
                           item['comment'],
                           style: TextStyle(
@@ -101,7 +101,7 @@ class TestimoniView extends StatelessWidget {
                         ),
                         const SizedBox(height: 10),
 
-                        // Rating bintang
+                        
                         Row(
                           children: List.generate(
                             5,

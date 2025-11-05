@@ -25,7 +25,7 @@ class ContactView extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            // Ikon header dengan efek gradien
+          
             Container(
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
@@ -61,7 +61,7 @@ class ContactView extends StatelessWidget {
 
             const SizedBox(height: 30),
 
-            // Info kontak
+            
             Card(
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(15),
@@ -90,7 +90,7 @@ class ContactView extends StatelessWidget {
 
             const SizedBox(height: 30),
 
-            // Form kirim pesan
+            
             Align(
               alignment: Alignment.centerLeft,
               child: Text(
@@ -104,7 +104,7 @@ class ContactView extends StatelessWidget {
             ),
             const SizedBox(height: 12),
 
-            // Input Nama
+            
             TextField(
               controller: nameController,
               decoration: InputDecoration(
@@ -121,7 +121,7 @@ class ContactView extends StatelessWidget {
             ),
             const SizedBox(height: 12),
 
-            // Input Pesan
+            
             TextField(
               controller: messageController,
               maxLines: 4,
@@ -140,7 +140,7 @@ class ContactView extends StatelessWidget {
 
             const SizedBox(height: 20),
 
-            // Tombol Kirim
+            
             Center(
               child: ElevatedButton.icon(
                 onPressed: () {

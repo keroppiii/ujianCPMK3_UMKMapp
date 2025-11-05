@@ -24,7 +24,7 @@ class DetailView extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Gambar Produk
+            
             ClipRRect(
               borderRadius: BorderRadius.circular(15),
               child: Image.network(
@@ -42,7 +42,7 @@ class DetailView extends StatelessWidget {
             ),
             const SizedBox(height: 20),
 
-            // Nama Produk
+
             Text(
               product['name'] ?? 'Nama tidak tersedia',
               style: const TextStyle(
@@ -54,7 +54,7 @@ class DetailView extends StatelessWidget {
 
             const SizedBox(height: 8),
 
-            // Harga Produk
+            
             Row(
               children: [
                 const Icon(Icons.attach_money, color: Colors.orangeAccent),
@@ -71,7 +71,7 @@ class DetailView extends StatelessWidget {
             ),
             const SizedBox(height: 20),
 
-            // Deskripsi Produk
+            
             const Text(
               'Deskripsi Produk',
               style: TextStyle(
@@ -93,7 +93,7 @@ class DetailView extends StatelessWidget {
 
             const SizedBox(height: 30),
 
-            // Tombol Beli Sekarang
+            
             Center(
               child: ElevatedButton.icon(
                 onPressed: () {

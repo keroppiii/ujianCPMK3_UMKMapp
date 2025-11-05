@@ -21,7 +21,7 @@ class AboutView extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            // Logo UMKM Lokal
+            
             Container(
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
@@ -62,7 +62,7 @@ class AboutView extends StatelessWidget {
             ),
             const SizedBox(height: 25),
 
-            // Misi Kami Section
+           
             Align(
               alignment: Alignment.centerLeft,
               child: Text(
@@ -103,7 +103,7 @@ class AboutView extends StatelessWidget {
 
             const SizedBox(height: 30),
 
-            // Footer
+           
             Text(
               '© 2025 UMKM Lokal\nBersama Membangun Ekonomi Indonesia',
               textAlign: TextAlign.center,

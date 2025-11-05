@@ -37,7 +37,7 @@ class HomeView extends GetView<HomeController> {
         ],
       ),
 
-      // Drawer (menu samping)
+      // Drawer 
       drawer: Drawer(
         backgroundColor: Colors.white,
         child: ListView(
@@ -82,7 +82,7 @@ class HomeView extends GetView<HomeController> {
         ),
       ),
 
-      // Konten utama: Grid produk
+      //Grid produk
       body: Obx(() {
         return Padding(
           padding: const EdgeInsets.all(16),
@@ -112,7 +112,7 @@ class HomeView extends GetView<HomeController> {
     );
   }
 
-  // 🔹 Helper widget untuk Drawer Item agar konsisten tampilannya
+
   Widget _buildDrawerItem({
     required IconData icon,
     required String title,
